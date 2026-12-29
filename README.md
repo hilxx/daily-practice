@@ -4,10 +4,14 @@ My journey to becoming a frontend developer.
 
 ## JavaScript
 
+- [DAY 01 — 장바구니 결제 금액](javascript/day01/README.md)
 - [DAY 02 — 장바구니 결제 금액](javascript/day02/README.md)
 - [DAY 03 — 판매 가능한 상품](javascript/day03/README.md)
 - [DAY 04 — 게시판 데이터 가공](javascript/day04/README.md)
 - [DAY 05 — 게시판 검색](javascript/day05/README.md)
+
+## notes
+- 문제를 풀며 겪었던 시행착오 메모
 
 ## Test
 
