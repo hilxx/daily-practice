@@ -26,8 +26,9 @@ const data = [
   }
 ];
 
-function searchPosts(posts, keyword) {
-  // TODO: 직접 구현하세요.
+function searchPosts(data, keyword) {
+  return data
+    .filter(item => item.title.includes(keyword));
 }
 
 module.exports = { searchPosts, data };
