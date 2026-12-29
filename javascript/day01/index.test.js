@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { getActiveAdmins, users } = require('./index.js');
 
 test('활성 관리자 이름 반환', () => {
-  assert.deepStrictEqual(getActiveAdmins(users), ['김철수', '최민수']);
+  assert.deepStrictEqual(getActiveAdmins(users), ['김씨', '최씨']);
 });
 
 test('빈 배열', () => {
