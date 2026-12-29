@@ -31,8 +31,9 @@ const data = [
   }
 ];
 
-function getAvailableProducts(products) {
-  // TODO: 직접 구현하세요.
+function getAvailableProducts(data) {
+  return data
+    .filter(item => item.stock > 0 && item.isActive === true);
 }
 
 module.exports = { getAvailableProducts, data };
