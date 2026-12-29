@@ -1,0 +1,14 @@
+# Daily Practice
+
+My journey to becoming a frontend developer.
+
+## JavaScript
+
+- [DAY 02 — 장바구니 결제 금액](javascript/day02/README.md)
+- [DAY 03 — 판매 가능한 상품](javascript/day03/README.md)
+- [DAY 04 — 게시판 데이터 가공](javascript/day04/README.md)
+- [DAY 05 — 게시판 검색](javascript/day05/README.md)
+
+## Test
+
+Node.js 20 이상에서 `node --test javascript/day05/index.test.js`를 실행합니다.
