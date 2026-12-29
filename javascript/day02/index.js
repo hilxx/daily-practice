@@ -25,8 +25,11 @@ const data = [
   }
 ];
 
-function getSelectedTotal(cart) {
-  // TODO: 직접 구현하세요.
+function getSelectedTotal(data) {
+  return data
+    .filter(item => item.selected === true)
+    .map(item => item.price * item.quantity)
+    .reduce((acc, cur) => acc + cur, 0);
 }
 
 module.exports = { getSelectedTotal, data };
