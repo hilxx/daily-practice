@@ -16,3 +16,11 @@ My journey to becoming a frontend developer.
 ## Test
 
 Node.js 20 이상에서 `node --test javascript/day05/index.test.js`를 실행합니다.
+
+
+### 파일별 주체
+README.md - chatGPT
+index.js 초기 코드 - chatGPT
+index.js 풀이 - 은정
+index.test.js - chatGPT
+notes.md - 은정
