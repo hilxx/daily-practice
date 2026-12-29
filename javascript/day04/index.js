@@ -1,4 +1,4 @@
-const data = [
+const posts = [
   {
     "id": 1,
     "title": "홈페이지 이용 안내",
@@ -26,7 +26,13 @@ const data = [
 ];
 
 function formatPosts(posts) {
-  // TODO: 직접 구현하세요.
+  return posts
+    .map(post => ({
+      id: post.id,
+      title: post.title,
+      type: post.isNotice ? "공지" : "일반",
+      views: post.views + "회"
+    }));
 }
 
-module.exports = { formatPosts, data };
+module.exports = { formatPosts, posts };
