@@ -1,6 +1,7 @@
 # Daily Practice
 
 My journey to becoming a frontend developer.
+(chatGPT 플러그인을 사용하여 매일 문제 출제 > 풀이 후 커밋)
 
 ## JavaScript
 
