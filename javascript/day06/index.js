@@ -24,3 +24,11 @@ const data = [
     "content": "이벤트 당첨자를 발표합니다."
   }
 ];
+
+function getPostById(data, id) {
+  return data
+    .find(item => item.id === id) ?? null;
+}
+
+
+module.exports = { getPostById, data };
