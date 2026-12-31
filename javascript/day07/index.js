@@ -5,3 +5,12 @@ const data = [
   { id: 4, title: "신규 서비스 소개", category: "일반", views: 200 },
   { id: 5, title: "회원가입 안내", category: "공지", views: 60 }
 ];
+
+function getCategoryViews(data, category) {
+  return data
+    .filter(item => item.category === category)
+    .reduce((acc, cur) => acc + cur.views, 0);
+    // acc 누적값, cur 현재값
+}
+
+module.exports = { getCategoryViews, data };
